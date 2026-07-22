@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the accompanying thesis."
+title: "Möbius Maps, Fractals & Jewellery"
+type: software
+authors:
+  - family-names: Donlan
+    given-names: Cian
+version: 0.1.0
+date-released: 2026-07-22
